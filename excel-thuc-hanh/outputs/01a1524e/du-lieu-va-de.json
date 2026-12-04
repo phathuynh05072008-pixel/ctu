@@ -1,0 +1,477 @@
+{
+  "data": [
+    [
+      "KS01",
+      "18-24",
+      "Sinh viên",
+      "Dưới 5 triệu VNĐ",
+      "Tiểu thuyết;Kỹ năng sống",
+      "Hằng ngày",
+      "Đã từng",
+      "Chắc chắn có",
+      "Rất thoải mái",
+      0
+    ],
+    [
+      "KS02",
+      "25-34",
+      "Nhân viên văn phòng",
+      "Từ 5 - 10 triệu VNĐ",
+      "Truyện tranh/Manga;Tiểu thuyết",
+      "Vài lần một tuần",
+      "Chưa bao giờ",
+      "Có thể",
+      "Khá thoải mái",
+      3
+    ],
+    [
+      "KS03",
+      "35-44",
+      "Lao động tự do",
+      "10 - 20 triệu VNĐ",
+      "Kinh tế",
+      "Vài lần một tháng",
+      "Chưa bao giờ",
+      "Chưa chắc",
+      "Hơi e ngại",
+      6
+    ],
+    [
+      "KS04",
+      "45+",
+      "Khác",
+      "Trên 20 triệu VNĐ",
+      "Kỹ năng sống;Kinh tế;Truyện tranh/Manga",
+      "Hằng ngày",
+      "Đã từng",
+      "Không",
+      "Không thoải mái",
+      1
+    ],
+    [
+      "KS05",
+      "18-24",
+      "Nhân viên văn phòng",
+      "Dưới 5 triệu VNĐ",
+      "Tiểu thuyết",
+      "Vài lần một tuần",
+      "Chưa bao giờ",
+      "Chắc chắn có",
+      "Rất thoải mái",
+      4
+    ],
+    [
+      "KS06",
+      "25-34",
+      "Lao động tự do",
+      "Từ 5 - 10 triệu VNĐ",
+      "",
+      "Vài lần một tháng",
+      "Chưa bao giờ",
+      "Chưa chắc",
+      "Khá thoải mái",
+      7
+    ],
+    [
+      "KS07",
+      "35-44",
+      "Khác",
+      "Trên 20 triệu VNĐ",
+      "Kinh tế;Truyện tranh/Manga",
+      "Hằng ngày",
+      "Đã từng",
+      "Không",
+      "Hơi e ngại",
+      2
+    ],
+    [
+      "KS08",
+      "45+",
+      "Sinh viên",
+      "Dưới 5 triệu VNĐ",
+      "Kỹ năng sống",
+      "Vài lần một tuần",
+      "Chưa bao giờ",
+      "Chắc chắn có",
+      "Rất thoải mái",
+      5
+    ],
+    [
+      "KS09",
+      "18-24",
+      "Lao động tự do",
+      "Từ 5 - 10 triệu VNĐ",
+      "Tiểu thuyết;Kỹ năng sống",
+      "Vài lần một tháng",
+      "Chưa bao giờ",
+      "Có thể",
+      "Khá thoải mái",
+      0
+    ],
+    [
+      "KS10",
+      "25-34",
+      "Khác",
+      "10 - 20 triệu VNĐ",
+      "Truyện tranh/Manga;Tiểu thuyết",
+      "Hằng ngày",
+      "Đã từng",
+      "Chưa chắc",
+      "Hơi e ngại",
+      3
+    ],
+    [
+      "KS11",
+      "35-44",
+      "Sinh viên",
+      "Trên 20 triệu VNĐ",
+      "Kinh tế",
+      "Vài lần một tuần",
+      "Chưa bao giờ",
+      "Chắc chắn có",
+      "Không thoải mái",
+      6
+    ],
+    [
+      "KS12",
+      "45+",
+      "Nhân viên văn phòng",
+      "Dưới 5 triệu VNĐ",
+      "Kỹ năng sống;Kinh tế;Truyện tranh/Manga",
+      "Vài lần một tháng",
+      "Chưa bao giờ",
+      "Có thể",
+      "Rất thoải mái",
+      1
+    ],
+    [
+      "KS13",
+      "18-24",
+      "Khác",
+      "10 - 20 triệu VNĐ",
+      "Tiểu thuyết",
+      "Hằng ngày",
+      "Đã từng",
+      "Chưa chắc",
+      "Khá thoải mái",
+      4
+    ],
+    [
+      "KS14",
+      "25-34",
+      "Sinh viên",
+      "Trên 20 triệu VNĐ",
+      "",
+      "Vài lần một tuần",
+      "Chưa bao giờ",
+      "Không",
+      "Hơi e ngại",
+      7
+    ],
+    [
+      "KS15",
+      "35-44",
+      "Nhân viên văn phòng",
+      "Dưới 5 triệu VNĐ",
+      "Kinh tế;Truyện tranh/Manga",
+      "Vài lần một tháng",
+      "Chưa bao giờ",
+      "Chắc chắn có",
+      "Rất thoải mái",
+      2
+    ],
+    [
+      "KS16",
+      "45+",
+      "Lao động tự do",
+      "Từ 5 - 10 triệu VNĐ",
+      "Kỹ năng sống",
+      "Hằng ngày",
+      "Đã từng",
+      "Chưa chắc",
+      "Khá thoải mái",
+      5
+    ],
+    [
+      "KS17",
+      "18-24",
+      "Sinh viên",
+      "10 - 20 triệu VNĐ",
+      "Tiểu thuyết;Kỹ năng sống",
+      "Vài lần một tuần",
+      "Chưa bao giờ",
+      "Không",
+      "Hơi e ngại",
+      0
+    ],
+    [
+      "KS18",
+      "25-34",
+      "Nhân viên văn phòng",
+      "Trên 20 triệu VNĐ",
+      "Truyện tranh/Manga;Tiểu thuyết",
+      "Vài lần một tháng",
+      "Chưa bao giờ",
+      "Chắc chắn có",
+      "Không thoải mái",
+      3
+    ],
+    [
+      "KS19",
+      "35-44",
+      "Lao động tự do",
+      "Từ 5 - 10 triệu VNĐ",
+      "Kinh tế",
+      "Hằng ngày",
+      "Đã từng",
+      "Có thể",
+      "Rất thoải mái",
+      6
+    ],
+    [
+      "KS20",
+      "45+",
+      "Khác",
+      "10 - 20 triệu VNĐ",
+      "Kỹ năng sống;Kinh tế;Truyện tranh/Manga",
+      "Vài lần một tuần",
+      "Chưa bao giờ",
+      "Chưa chắc",
+      "Khá thoải mái",
+      1
+    ],
+    [
+      "KS21",
+      "18-24",
+      "Nhân viên văn phòng",
+      "Trên 20 triệu VNĐ",
+      "Tiểu thuyết",
+      "Vài lần một tháng",
+      "Chưa bao giờ",
+      "Chắc chắn có",
+      "Hơi e ngại",
+      4
+    ],
+    [
+      "KS22",
+      "25-34",
+      "Lao động tự do",
+      "Dưới 5 triệu VNĐ",
+      "",
+      "Hằng ngày",
+      "Đã từng",
+      "Có thể",
+      "Rất thoải mái",
+      7
+    ],
+    [
+      "KS23",
+      "35-44",
+      "Khác",
+      "Từ 5 - 10 triệu VNĐ",
+      "Kinh tế;Truyện tranh/Manga",
+      "Vài lần một tuần",
+      "Chưa bao giờ",
+      "Chưa chắc",
+      "Khá thoải mái",
+      2
+    ],
+    [
+      "KS24",
+      "45+",
+      "Sinh viên",
+      "10 - 20 triệu VNĐ",
+      "Kỹ năng sống",
+      "Vài lần một tháng",
+      "Chưa bao giờ",
+      "Không",
+      "Hơi e ngại",
+      5
+    ]
+  ],
+  "tasks": [
+    [
+      "01",
+      "Chuẩn bị",
+      "Đổi tên Sheet1 thành KhaoSat. Bật Filter cho A6:T30; cố định dòng tiêu đề."
+    ],
+    [
+      "02",
+      "COUNTIF",
+      "Đếm người 18-24 tuổi và số Sinh viên."
+    ],
+    [
+      "03",
+      "AutoFilter",
+      "Lọc mức 10 - 20 triệu VNĐ và Trên 20 triệu VNĐ. Sao chép dòng hiện sang ThuNhapCao."
+    ],
+    [
+      "04",
+      "AutoFilter",
+      "Lọc đúng Vài lần một tuần. Sao chép sang NguoiDocThuongXuyen (không gồm Hằng ngày)."
+    ],
+    [
+      "05",
+      "COUNTIF",
+      "Đếm đủ 4 mức thu nhập và 2 mức đã trao đổi."
+    ],
+    [
+      "06",
+      "COUNTIFS",
+      "Đếm Sinh viên đồng thời có tần suất Vài lần một tuần."
+    ],
+    [
+      "07",
+      "Thống kê nhóm",
+      "Lập bảng số người theo nghề nghiệp, độ tuổi và mức thoải mái."
+    ],
+    [
+      "08",
+      "AVERAGE, MAX, MIN",
+      "Với J7:J30 (sách/tháng), tính trung bình, lớn nhất, nhỏ nhất. Không tính trung bình các nhãn thu nhập."
+    ],
+    [
+      "09",
+      "ROUND",
+      "Làm tròn trung bình ở câu 8 đến 2 chữ số thập phân."
+    ],
+    [
+      "10",
+      "IF / IFS",
+      "K7:K30: Dưới 5 -> Thấp; Từ 5 - 10 -> Trung bình; hai mức còn lại -> Cao. Dùng nhãn khoảng, không suy ra thu nhập cá nhân."
+    ],
+    [
+      "11",
+      "IF + OR",
+      "L7:L30: Chắc chắn có hoặc Có thể -> Sẵn sàng; còn lại -> Không sẵn sàng."
+    ],
+    [
+      "12",
+      "SWITCH",
+      "M7:M30: Rất thoải mái=3; Khá thoải mái=2; Hơi e ngại=1; Không thoải mái=0."
+    ],
+    [
+      "13",
+      "IF + OR",
+      "N7:N30: Hằng ngày hoặc Vài lần một tuần -> Thường xuyên; còn lại -> Không thường xuyên."
+    ],
+    [
+      "14",
+      "LEN, SUBSTITUTE",
+      "O7:O30: đếm thể loại cách nhau bởi ;. Ô trống phải cho 0. Dữ liệu mẫu không có dấu ; thừa."
+    ],
+    [
+      "15",
+      "SEARCH",
+      "P7:P30: có Truyện tranh/Manga -> Có; không có -> Không."
+    ],
+    [
+      "16",
+      "Tách chuỗi",
+      "Tách E7:E30 sang R:T. Dùng TEXTSPLIT nếu có; hoặc Data > Text to Columns > Delimited > Semicolon."
+    ],
+    [
+      "17",
+      "TEXTJOIN",
+      "Q7:Q30: ghép R:T bằng dấu |, bỏ qua ô trống."
+    ],
+    [
+      "18",
+      "Data Validation",
+      "Tạo danh sách chọn nghề tại ThongKe!G7; H7 đếm nghề đang chọn."
+    ],
+    [
+      "19",
+      "Pie",
+      "Vẽ biểu đồ tròn tỷ trọng độ tuổi từ ThongKe!B15:C19."
+    ],
+    [
+      "20",
+      "Column",
+      "Vẽ biểu đồ cột số người theo nghề từ B8:C12; thêm nhãn số người."
+    ],
+    [
+      "21",
+      "Column",
+      "Vẽ biểu đồ cột số người sẵn sàng/không sẵn sàng từ B29:C31; thêm nhãn."
+    ],
+    [
+      "22",
+      "Column",
+      "Vẽ biểu đồ so sánh 4 mức thoải mái từ B22:C26."
+    ],
+    [
+      "23",
+      "Combo",
+      "B36:D40: cột = số người mỗi mức thu nhập; đường = số đọc thường xuyên trong nhóm. Cùng đơn vị người, dùng chung trục."
+    ],
+    [
+      "24",
+      "Power Query + Pivot",
+      "Chuẩn hóa E thành mỗi dòng một người-một thể loại (Split into Rows), rồi Pivot: Rows=Thể loại; Values=Count of Mã. Ô trống không tính."
+    ],
+    [
+      "25",
+      "Kiểm tra",
+      "Tổng đếm theo tuổi/nghề/thu nhập/thoải mái đều bằng 24. Tổng lượt thể loại bằng SUM(O7:O30), không nhất thiết bằng 24."
+    ]
+  ],
+  "heads": [
+    "Mã",
+    "Độ tuổi",
+    "Nghề nghiệp",
+    "Thu nhập",
+    "Thể loại yêu thích",
+    "Tần suất đọc",
+    "Đã trao đổi",
+    "Sẵn lòng đăng sách",
+    "Thoải mái với app",
+    "Sách/tháng",
+    "Nhóm thu nhập",
+    "Sẵn sàng chia sẻ",
+    "Mã thoải mái",
+    "Thói quen đọc",
+    "Số thể loại",
+    "Thích Manga?",
+    "Ghép thể loại",
+    "Thể loại 1",
+    "Thể loại 2",
+    "Thể loại 3"
+  ],
+  "ages": [
+    "18-24",
+    "25-34",
+    "35-44",
+    "45+"
+  ],
+  "jobs": [
+    "Sinh viên",
+    "Nhân viên văn phòng",
+    "Lao động tự do",
+    "Khác"
+  ],
+  "incomes": [
+    "Dưới 5 triệu VNĐ",
+    "Từ 5 - 10 triệu VNĐ",
+    "10 - 20 triệu VNĐ",
+    "Trên 20 triệu VNĐ"
+  ],
+  "freqs": [
+    "Hằng ngày",
+    "Vài lần một tuần",
+    "Vài lần một tháng",
+    "Hiếm khi"
+  ],
+  "comfort": [
+    "Rất thoải mái",
+    "Khá thoải mái",
+    "Hơi e ngại",
+    "Không thoải mái"
+  ],
+  "willing": [
+    "Chắc chắn có",
+    "Có thể",
+    "Chưa chắc",
+    "Không"
+  ]
+}

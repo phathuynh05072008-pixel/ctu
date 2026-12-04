@@ -1,0 +1,154 @@
+=== TRANG 1 ===
+ 
+  
+  
+ 
+ 
+ 
+ 
+  
+ 
+S  d ng t p tin kh o sát "K t qu _kh o sát chi ti t_250_ng i tham gia.xlsx", th c hi n 
+các yêu c u sau: 
+1. i tên Sheet thành KhaoSat. 
+2. m có bao nhiêu ng i trong  tu i "18-24"? 
+3. L c danh sách nh ng ng i có thu nh p t  "10 - 20 tri u VN " tr  lên. 
+4. m có bao nhiêu ng i là "Sinh viên"? 
+5. L c ra nh ng ng i có t n su t c sách là "Vài l n m t tu n" và l u thành m t 
+sheet m i tên là NguoiDocThuongXuyen. 
+ 
+ 
+ Dùng AutoFilter  l c d  li u. 
+ Dùng hàm COUNTIF  m s  dòng th a i u ki n. 
+  copy d  li u l c ra sheet m i: ch n toàn b  > Copy > t o sheet m i > Paste. 
+ 
+ 
+Hàm th ng kê c  b n  COUNTIF, COUNTIFS, AVERAGE, MAX, MIN  
+M c tiêu: 
+ S  d ng các hàm m có i u ki n. 
+ Th ng kê theo nhóm n và nhóm k t h p. 
+ Tính toán mô t  c i m d  li u. 
+ 
+S  d ng Sheet KhaoSat ã chu n b   bài tr c, th c hi n các yêu c u sau: 
+1. m s  ng i có thu nh p: 
+ D i 5 tri u VN  
+ T  5 - 10 tri u VN  
+ Trên 20 tri u VN  
+2. m s  ng i: 
+
+=== TRANG 2 ===
+ 
+ Có tr i nghi m trao i sách | exchange_experience ( ã t ng) 
+ Ch a bao gi  trao i sách 
+3. m s  ng  c sách vài l n m t tu . 
+4. T o b ng tóm t t s  ng i theo t ng ngh  nghi p: 
+ Nhân viên v n phòng 
+ Sinh viên 
+ Lao ng t  do 
+ Khác 
+5. Tính s  l ng ng i theo t ng m c  tho i mái v i ng d ng m i: 
+ R t tho i mái 
+ Khá tho i mái 
+ H i e ng i 
+ Không tho i mái 
+ 
+ 
+ Dùng các hàm: 
+ =COUNTIF(range, "giá tr ") 
+ =COUNTIFS(range1, "giá tr 1", range2, "giá tr 2") 
+ Có th  t o b ng th ng kê trong vùng m i t  c t d  li u. 
+ G i ý: s  d ng Data Validation  tránh l i chính t  khi t o b ng ph . 
+ 
+ 
+ 
+ Phân lo i d  li u nh tính thành các nhóm (m c , lo i hình, u tiên). 
+ Mã hóa giá tr  ch  thành s  ph c v  phân tích. 
+ S  d ng hàm IF, IFS, và SWITCH  x  lý d  li u. 
+ 
+ 
+S  d ng Sheet KhaoSat, th c hi n các b c sau: 
+1. Thêm c t m i "Nhóm thu nh p": 
+ N u d i 5 tri p" 
+ T  5 n 10 tri  
+ Trên 10 tri  
+2. Thêm c t "S n sàng chia s ": 
+ N u "willingness_to_list" là "Ch c ch n có" ho c "Có th n sàng" 
+ Các giá tr  n sàng" 
+3. Mã hóa m c  tho i mái v i ng d ng m i: 
+ "R t tho  
+ "Khá tho  
+ "H i e ng  
+
+=== TRANG 3 ===
+ 
+ "Không tho  
+4. T o c t "Thói quen c": 
+ N u c sách t  "vài l n m t tu n" tr  ng xuyên" 
+ D i m c ng xuyên" 
+ 
+ 
+ Chèn c t m i bên ph i c t c n x  lý. 
+ Dùng: 
+ IF(logic_test, value_if_true, value_if_false) 
+ IFS(condition1, result1, condition2, result2,...)  
+ Ho c SWITCH(expression, value1, result1, value2, result2, ..., default)  
+ 
+ 
+ 
+ Làm vi c v i d  li u ch a nhi u giá tr  trong m t ô (d ng danh sách phân tách b ng 
+d u ;). 
+ S  d ng các hàm x  lý chu i: TEXTSPLIT, TEXTJOIN, LEN, SUBSTITUTE, 
+SEARCH. 
+ 
+ 
+D  li u trong c t genre_preference (c t E) th  hi n s  thích th  lo i sách c a ng i tham 
+gia kh o sát, c ng n cách b ng d u ;. 
+Th c hi n các yêu c u sau: 
+1. T o c t m i "S  l ng th  lo i yêu thích"  th  hi n s  l ng th  lo i m i ng i 
+ch n. 
+2. T o c t m i "Có thích truy n tranh không?"  n u trong danh sách có ch a 
+"Truy n tranh/Manga" thì ghi "Có", ng c l i ghi "Không". 
+3. (Nâng cao) Tách d  li u thành các c t riêng: Th  lo i 1, Th  lo i 2, Th  lo i 3, ... 
+4. (T  ch n) T o Pivot Table  m s  ng i yêu thích t ng th  lo i sách (tính t ng 
+l t xu t hi n c a m i th  lo i trong toàn b  b ng kh o sát). 
+ 
+ 
+  m s  m c phân tách b i ;, dùng công th c: 
+=LEN(E2)-LEN(SUBSTITUTE(E2,";",""))+1 
+  ki m tra có ch a chu  
+=IF(ISNUMBER(SEARCH("Truy n tranh/Manga", E2)), "Có", "Không") 
+ V i Excel 365 ho c Excel 2021: 
+ Dùng =TEXTSPLIT(E2, ";")  tách th  lo i sang nhi u c t. 
+ N u không có TEXTSPLIT, dùng Power Query  tách chu i. 
+ 
+
+=== TRANG 4 ===
+ 
+ 
+ 
+T o bi u  c t, tròn, và bi u  k t h p t  d  li u th ng kê 
+M c tiêu: 
+ S  d ng bi u   trình bày d  li u nh l ng và nh tính. 
+ Ch n úng lo i bi u  cho t ng lo i d  li u. 
+ Tùy ch nh bi u   t ng tính th m m  và d  hi u. 
+ 
+ 
+S  d ng d  li u ã x  lý trong các ti t tr c, th c hi n tr c quan hóa các thông tin sau: 
+1. V  bi u  tròn th  hi n t  l  ng i tham gia theo  tu i. 
+2. V  bi u  c t th  hi n s  l ng ng i thu c t ng nhóm ngh  nghi p. 
+3. V  bi u  c t có nhãn d  li u th  hi n s  ng i s n sàng chia s  sách. 
+4. V  bi u  so sánh s  ng i dùng ng d ng theo t ng m c  tho i mái v i app 
+m i. 
+5. (Nâng cao) T o bi u  k t h p: C t + ng 
+ C t: S  ng i theo nhóm thu nh p 
+ ng: S  ng i c sách th ng xuyên trong t ng nhóm thu nh p 
+ 
+ 
+ S  d ng tính n n các lo i: 
+ Pie Chart: cho t  l  
+ Column Chart: cho s  l ng 
+ Combo Chart: dùng cho bi u  k t h p 
+ t tiêu  rõ ràng, chú thích y . 
+ Tùy ch nh màu s c, phông ch , d  li u hi n th  (Data Labels). 
+ 
+  
